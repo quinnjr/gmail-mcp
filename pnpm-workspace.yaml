@@ -14,3 +14,7 @@ minimumReleaseAgeExclude:
   - '@napi-rs/keyring-win32-ia32-msvc@2.1.0'
   - '@napi-rs/keyring-win32-x64-msvc@2.1.0'
   - '@napi-rs/keyring@2.1.0'
+overrides:
+  # googleapis-common 8.0.x pins gaxios 7.1.3, the one release that listed
+  # rimraf (and with it old glob and minimatch) as a runtime dependency.
+  gaxios@7.1.3: ^7.3.1
